@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #eee7ff, #f8f5ff);
+    color: #29223d;
+}
+
+/* Profile Card */
+.profile-card {
+    width: 360px;
+    padding: 35px 30px;
+    text-align: center;
+    background: linear-gradient(145deg, #ffffff, #f5f0ff);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(91, 65, 145, 0.18);
+    transition: 0.4s ease;
+}
+
+/* Card Hover - Bonus */
+.profile-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(91, 65, 145, 0.28);
+}
+
+/* Avatar */
+.avatar-container {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #e5d8ff;
+}
+
+/* Bonus: Status Indicator */
+.status-dot {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background-color: #22c55e;
+    border: 3px solid white;
+    border-radius: 50%;
+    right: 5px;
+    bottom: 8px;
+}
+
+/* Name */
+.name {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #29223d;
+}
+
+/* Title */
+.title {
+    font-size: 17px;
+    font-weight: 600;
+    color: #7c3aed;
+    margin-bottom: 15px;
+}
+
+/* Bio */
+.bio {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6b6478;
+    margin-bottom: 22px;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+/* Skill Badges */
+.badge {
+    padding: 7px 13px;
+    background-color: #eee7ff;
+    color: #6d28d9;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* Badge Hover */
+.badge:hover {
+    background-color: #7c3aed;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Buttons */
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px 15px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: #7c3aed;
+    color: white;
+}
+
+/* Secondary Button */
+.btn-secondary {
+    background-color: #e9e1ff;
+    color: #6d28d9;
+}
+
+/* Button Hover */
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-primary:hover {
+    background-color: #5b21b6;
+}
+
+.btn-secondary:hover {
+    background-color: #d8c8ff;
+}
